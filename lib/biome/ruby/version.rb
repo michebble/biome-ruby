@@ -2,6 +2,6 @@
 
 module Biome
   module Ruby
-    VERSION = '2.6.8'
+    VERSION = '2.6.9'
   end
 end
