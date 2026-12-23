@@ -3,7 +3,7 @@
 module Biome
   module Ruby
     module Upstream
-      VERSION = '2.6.5'
+      VERSION = '2.6.6'
 
       # rubygems platform name => upstream release filename
       NATIVE_PLATFORMS = {
