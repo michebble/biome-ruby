@@ -1,5 +1,9 @@
 # biome-ruby changelog
 
+## [2.6.7]
+
+- Update to [Biome CLI v2.6.7](https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.7)
+
 ## [2.6.6]
 
 - Update to [Biome CLI v2.6.6](https://github.com/biomejs/biome/releases/tag/%40biomejs%2Fbiome%402.6.6)
